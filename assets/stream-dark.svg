@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 284" width="880" height="284" fill="none" role="img" aria-labelledby="stream-dark-title stream-dark-desc">
+  <title id="stream-dark-title">Live Code Stream — PyTorch KD, SQL Agent, MRI Vision, .NET 8 CQRS</title>
+  <desc id="stream-dark-desc">Four-column downward-flowing source code stream from Masterthesis, sql_agent_env, BrainPath, and MultiShop.</desc>
+  <defs>
+    <clipPath id="stream-clip-dark">
+      <rect x="1" y="32" width="878" height="251" />
+    </clipPath>
+    <linearGradient id="fade-top-dark" x1="0" y1="32" x2="0" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fade-bot-dark" x1="0" y1="238" x2="0" y2="283" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="1" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+        font-variant-numeric: tabular-nums;
+      }
+      @keyframes flowDown {
+        0% { transform: translateY(-264px); }
+        100% { transform: translateY(0px); }
+      }
+      @keyframes dropSignal {
+        0% { stroke-dashoffset: 280; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .lane-1 { animation: flowDown 15s linear infinite; will-change: transform; }
+      .lane-2 { animation: flowDown 21s linear infinite; will-change: transform; }
+      .lane-3 { animation: flowDown 17s linear infinite; will-change: transform; }
+      .lane-4 { animation: flowDown 23s linear infinite; will-change: transform; }
+
+      .drop-1 { stroke-dasharray: 28 252; animation: dropSignal 4.2s linear infinite; }
+      .drop-2 { stroke-dasharray: 28 252; animation: dropSignal 5.4s linear 1.5s infinite; }
+      .drop-3 { stroke-dasharray: 28 252; animation: dropSignal 4.8s linear 2.7s infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .lane-1, .lane-2, .lane-3, .lane-4, .drop-1, .drop-2, .drop-3 {
+          animation: none !important;
+          transform: translateY(0px) !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Brutalist TUI Frame -->
+  <rect x="0.5" y="0.5" width="879" height="283" rx="4" fill="#0B1120" stroke="#334155" />
+
+  <!-- Top Pane Header Bar (4 Column File Headers) -->
+  <path d="M1 4.5 C1 2.5 2.5 1 4.5 1 H875.5 C877.5 1 879 2.5 879 4.5 V32 H1 Z" fill="#131C2E" />
+  <line x1="1" y1="32" x2="879" y2="32" stroke="#334155" />
+
+  <!-- Column Header Labels -->
+  <rect x="14" y="13" width="5" height="5" fill="#22C55E" />
+  <text x="26"  y="20" class="mono" font-size="10.5" font-weight="600" fill="#F8FAFC">01/kd_loss.py</text>
+  <text x="206" y="20" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">pytorch</text>
+
+  <rect x="234" y="13" width="5" height="5" fill="#22C55E" />
+  <text x="246" y="20" class="mono" font-size="10.5" font-weight="600" fill="#F8FAFC">02/sql_guard.py</text>
+  <text x="426" y="20" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">fastapi</text>
+
+  <rect x="454" y="13" width="5" height="5" fill="#22C55E" />
+  <text x="466" y="20" class="mono" font-size="10.5" font-weight="600" fill="#F8FAFC">03/mri_infer.py</text>
+  <text x="646" y="20" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">vision</text>
+
+  <rect x="674" y="13" width="5" height="5" fill="#22C55E" />
+  <text x="686" y="20" class="mono" font-size="10.5" font-weight="600" fill="#F8FAFC">04/cqrs_bus.cs</text>
+  <text x="866" y="20" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">.net 8</text>
+
+  <!-- Header Vertical Splits -->
+  <line x1="220" y1="1" x2="220" y2="32" stroke="#334155" />
+  <line x1="440" y1="1" x2="440" y2="32" stroke="#334155" />
+  <line x1="660" y1="1" x2="660" y2="32" stroke="#334155" />
+
+  <!-- ==================== MASKED DOWNWARD CODE WATERFALL ==================== -->
+  <g clip-path="url(#stream-clip-dark)">
+
+    <!-- Interior Vertical Dividers + Downward Phosphor Signal Pulses -->
+    <line x1="220" y1="32" x2="220" y2="283" stroke="#1E293B" />
+    <line x1="440" y1="32" x2="440" y2="283" stroke="#1E293B" />
+    <line x1="660" y1="32" x2="660" y2="283" stroke="#1E293B" />
+
+    <line x1="220" y1="32" x2="220" y2="283" stroke="#22C55E" stroke-width="1.5" class="drop-1" />
+    <line x1="440" y1="32" x2="440" y2="283" stroke="#22C55E" stroke-width="1.5" class="drop-2" />
+    <line x1="660" y1="32" x2="660" y2="283" stroke="#22C55E" stroke-width="1.5" class="drop-3" />
+
+    <!-- LANE 1: PyTorch Knowledge Distillation (Masterthesis) -->
+    <g class="lane-1 mono" font-size="10.5">
+      <!-- Cycle A -->
+      <text x="14" y="52"  fill="#94A3B8"># teacher -&gt; student T=4.0</text>
+      <text x="14" y="74"  fill="#F8FAFC"><tspan fill="#22C55E">def</tspan> kd_step(t_net, s_net):</text>
+      <text x="14" y="96"  fill="#CBD5E1">  with torch.no_grad():</text>
+      <text x="14" y="118" fill="#CBD5E1">    z_t = t_net(x) / <tspan fill="#22C55E">4.0</tspan></text>
+      <text x="14" y="140" fill="#CBD5E1">  z_s = s_net(x) / <tspan fill="#22C55E">4.0</tspan></text>
+      <text x="14" y="162" fill="#CBD5E1">  p_t = z_t.softmax(-1)</text>
+      <text x="14" y="184" fill="#CBD5E1">  p_s = z_s.log_softmax(-1)</text>
+      <text x="14" y="206" fill="#F8FAFC">  kl = F.<tspan fill="#22C55E">kl_div</tspan>(p_s, p_t)</text>
+      <text x="14" y="228" fill="#CBD5E1">  loss = 0.7 * kl * 16.0</text>
+      <text x="14" y="250" fill="#CBD5E1">  loss += 0.3 * ce(z_s, y)</text>
+      <text x="14" y="272" fill="#94A3B8">  loss.backward()</text>
+      <text x="14" y="294" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> loss.item()</text>
+      <!-- Cycle B (+264px exact seamless clone) -->
+      <text x="14" y="316" fill="#94A3B8"># teacher -&gt; student T=4.0</text>
+      <text x="14" y="338" fill="#F8FAFC"><tspan fill="#22C55E">def</tspan> kd_step(t_net, s_net):</text>
+      <text x="14" y="360" fill="#CBD5E1">  with torch.no_grad():</text>
+      <text x="14" y="382" fill="#CBD5E1">    z_t = t_net(x) / <tspan fill="#22C55E">4.0</tspan></text>
+      <text x="14" y="404" fill="#CBD5E1">  z_s = s_net(x) / <tspan fill="#22C55E">4.0</tspan></text>
+      <text x="14" y="426" fill="#CBD5E1">  p_t = z_t.softmax(-1)</text>
+      <text x="14" y="448" fill="#CBD5E1">  p_s = z_s.log_softmax(-1)</text>
+      <text x="14" y="470" fill="#F8FAFC">  kl = F.<tspan fill="#22C55E">kl_div</tspan>(p_s, p_t)</text>
+      <text x="14" y="492" fill="#CBD5E1">  loss = 0.7 * kl * 16.0</text>
+      <text x="14" y="514" fill="#CBD5E1">  loss += 0.3 * ce(z_s, y)</text>
+      <text x="14" y="536" fill="#94A3B8">  loss.backward()</text>
+      <text x="14" y="558" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> loss.item()</text>
+    </g>
+
+    <!-- LANE 2: Text-to-SQL Agent (sql_agent_env) -->
+    <g class="lane-2 mono" font-size="10.5">
+      <!-- Cycle A -->
+      <text x="234" y="52"  fill="#94A3B8"># ollama + gemini rag sql</text>
+      <text x="234" y="74"  fill="#F8FAFC"><tspan fill="#22C55E">async def</tspan> ask_db(prompt):</text>
+      <text x="234" y="96"  fill="#CBD5E1">  ctx = chroma.query(prompt)</text>
+      <text x="234" y="118" fill="#CBD5E1">  sql = <tspan fill="#22C55E">await</tspan> llm.plan(ctx)</text>
+      <text x="234" y="140" fill="#CBD5E1">  if not is_select(sql):</text>
+      <text x="234" y="162" fill="#94A3B8">    raise UnsafeSQLError()</text>
+      <text x="234" y="184" fill="#F8FAFC">  rows = <tspan fill="#22C55E">await</tspan> db.fetch(sql)</text>
+      <text x="234" y="206" fill="#CBD5E1">  await redis.push(id, sql)</text>
+      <text x="234" y="228" fill="#CBD5E1">  frame = DataFrame(rows)</text>
+      <text x="234" y="250" fill="#CBD5E1">  chart = infer_plot(frame)</text>
+      <text x="234" y="272" fill="#94A3B8">  # guard: SELECT-only ok</text>
+      <text x="234" y="294" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> AgentReply(chart)</text>
+      <!-- Cycle B (+264px) -->
+      <text x="234" y="316" fill="#94A3B8"># ollama + gemini rag sql</text>
+      <text x="234" y="338" fill="#F8FAFC"><tspan fill="#22C55E">async def</tspan> ask_db(prompt):</text>
+      <text x="234" y="360" fill="#CBD5E1">  ctx = chroma.query(prompt)</text>
+      <text x="234" y="382" fill="#CBD5E1">  sql = <tspan fill="#22C55E">await</tspan> llm.plan(ctx)</text>
+      <text x="234" y="404" fill="#CBD5E1">  if not is_select(sql):</text>
+      <text x="234" y="426" fill="#94A3B8">    raise UnsafeSQLError()</text>
+      <text x="234" y="448" fill="#F8FAFC">  rows = <tspan fill="#22C55E">await</tspan> db.fetch(sql)</text>
+      <text x="234" y="470" fill="#CBD5E1">  await redis.push(id, sql)</text>
+      <text x="234" y="492" fill="#CBD5E1">  frame = DataFrame(rows)</text>
+      <text x="234" y="514" fill="#CBD5E1">  chart = infer_plot(frame)</text>
+      <text x="234" y="536" fill="#94A3B8">  # guard: SELECT-only ok</text>
+      <text x="234" y="558" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> AgentReply(chart)</text>
+    </g>
+
+    <!-- LANE 3: Neuroimaging Vision (BrainPath) -->
+    <g class="lane-3 mono" font-size="10.5">
+      <!-- Cycle A -->
+      <text x="454" y="52"  fill="#94A3B8"># mri screening pipeline</text>
+      <text x="454" y="74"  fill="#22C55E">@torch.inference_mode()</text>
+      <text x="454" y="96"  fill="#F8FAFC"><tspan fill="#22C55E">def</tspan> screen_mri(volume):</text>
+      <text x="454" y="118" fill="#CBD5E1">  x = crop_roi(volume, 224)</text>
+      <text x="454" y="140" fill="#CBD5E1">  x = normalize_scan(x)</text>
+      <text x="454" y="162" fill="#CBD5E1">  emb = encoder.forward(x)</text>
+      <text x="454" y="184" fill="#CBD5E1">  logits = classifier(emb)</text>
+      <text x="454" y="206" fill="#F8FAFC">  prob = logits.<tspan fill="#22C55E">softmax</tspan>(-1)</text>
+      <text x="454" y="228" fill="#CBD5E1">  stage = prob.argmax(-1)</text>
+      <text x="454" y="250" fill="#CBD5E1">  score = prob.max().item()</text>
+      <text x="454" y="272" fill="#94A3B8">  record_eval(stage, score)</text>
+      <text x="454" y="294" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> Diagnosis(stage)</text>
+      <!-- Cycle B (+264px) -->
+      <text x="454" y="316" fill="#94A3B8"># mri screening pipeline</text>
+      <text x="454" y="338" fill="#22C55E">@torch.inference_mode()</text>
+      <text x="454" y="360" fill="#F8FAFC"><tspan fill="#22C55E">def</tspan> screen_mri(volume):</text>
+      <text x="454" y="382" fill="#CBD5E1">  x = crop_roi(volume, 224)</text>
+      <text x="454" y="404" fill="#CBD5E1">  x = normalize_scan(x)</text>
+      <text x="454" y="426" fill="#CBD5E1">  emb = encoder.forward(x)</text>
+      <text x="454" y="448" fill="#CBD5E1">  logits = classifier(emb)</text>
+      <text x="454" y="470" fill="#F8FAFC">  prob = logits.<tspan fill="#22C55E">softmax</tspan>(-1)</text>
+      <text x="454" y="492" fill="#CBD5E1">  stage = prob.argmax(-1)</text>
+      <text x="454" y="514" fill="#CBD5E1">  score = prob.max().item()</text>
+      <text x="454" y="536" fill="#94A3B8">  record_eval(stage, score)</text>
+      <text x="454" y="558" fill="#F8FAFC">  <tspan fill="#22C55E">return</tspan> Diagnosis(stage)</text>
+    </g>
+
+    <!-- LANE 4: .NET 8 CQRS Microservices (MultiShop) -->
+    <g class="lane-4 mono" font-size="10.5">
+      <!-- Cycle A -->
+      <text x="674" y="52"  fill="#94A3B8">// mediatr command handler</text>
+      <text x="674" y="74"  fill="#F8FAFC"><tspan fill="#22C55E">public record</tspan> OrderCmd(Id);</text>
+      <text x="674" y="96"  fill="#CBD5E1">sealed class OrderHandler</text>
+      <text x="674" y="118" fill="#94A3B8">  : IRequestHandler&lt;Cmd&gt;</text>
+      <text x="674" y="140" fill="#CBD5E1">{</text>
+      <text x="674" y="162" fill="#F8FAFC">  <tspan fill="#22C55E">public async</tspan> Task Handle(</text>
+      <text x="674" y="184" fill="#CBD5E1">    Cmd req, CancelTok ct)</text>
+      <text x="674" y="206" fill="#CBD5E1">  {</text>
+      <text x="674" y="228" fill="#CBD5E1">    var ev = Order.Create();</text>
+      <text x="674" y="250" fill="#F8FAFC">    <tspan fill="#22C55E">await</tspan> store.Save(ev);</text>
+      <text x="674" y="272" fill="#F8FAFC">    <tspan fill="#22C55E">await</tspan> bus.Publish(ev);</text>
+      <text x="674" y="294" fill="#CBD5E1">  } }</text>
+      <!-- Cycle B (+264px) -->
+      <text x="674" y="316" fill="#94A3B8">// mediatr command handler</text>
+      <text x="674" y="338" fill="#F8FAFC"><tspan fill="#22C55E">public record</tspan> OrderCmd(Id);</text>
+      <text x="674" y="360" fill="#CBD5E1">sealed class OrderHandler</text>
+      <text x="674" y="382" fill="#94A3B8">  : IRequestHandler&lt;Cmd&gt;</text>
+      <text x="674" y="404" fill="#CBD5E1">{</text>
+      <text x="674" y="426" fill="#F8FAFC">  <tspan fill="#22C55E">public async</tspan> Task Handle(</text>
+      <text x="674" y="448" fill="#CBD5E1">    Cmd req, CancelTok ct)</text>
+      <text x="674" y="470" fill="#CBD5E1">  {</text>
+      <text x="674" y="492" fill="#CBD5E1">    var ev = Order.Create();</text>
+      <text x="674" y="514" fill="#F8FAFC">    <tspan fill="#22C55E">await</tspan> store.Save(ev);</text>
+      <text x="674" y="536" fill="#F8FAFC">    <tspan fill="#22C55E">await</tspan> bus.Publish(ev);</text>
+      <text x="674" y="558" fill="#CBD5E1">  } }</text>
+    </g>
+
+    <!-- Smooth Top & Bottom Gradient Shadow Overlays -->
+    <rect x="1" y="32" width="878" height="44" fill="url(#fade-top-dark)" />
+    <rect x="1" y="238" width="878" height="45" fill="url(#fade-bot-dark)" />
+  </g>
+</svg>
